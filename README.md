@@ -10,6 +10,10 @@
 > works with. Orangetheory does not publish this API: it may stop working at any time if they change
 > their app, and using it may go against their terms of service. Use at your own risk.
 
+> **AI disclosure:** This integration was entirely "vibe coded" with AI ([Claude](https://claude.ai)).
+> The code was not written or reviewed line by line by a human. Treat it as experimental, and read the
+> code before installing it if that matters to you. Bug reports and pull requests are welcome.
+
 Adds your Orangetheory workouts and bookings to Home Assistant, using a bundled copy of the
 unofficial [`otf-api`](https://github.com/NodeJSmith/otf-api) library, version 0.22.0.
 
