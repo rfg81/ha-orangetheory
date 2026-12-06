@@ -1,0 +1,49 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sign in to Orangetheory",
+        "description": "Use the same email and password as the Orangetheory app. This uses an unofficial API that Orangetheory may change at any time.",
+        "data": {
+          "email": "Email",
+          "password": "Password"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Orangetheory password",
+        "description": "Orangetheory rejected the saved password for {email}. Enter the current one.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Orangetheory rejected the email or password.",
+      "cannot_connect": "Could not reach Orangetheory. Try again in a few minutes.",
+      "unknown": "Unexpected error. Check the Home Assistant logs."
+    },
+    "abort": {
+      "already_configured": "This Orangetheory account is already set up.",
+      "reauth_successful": "Password updated.",
+      "wrong_account": "That password belongs to a different Orangetheory account."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "last_workout": { "name": "Last workout" },
+      "last_workout_splat_points": { "name": "Last workout splat points" },
+      "last_workout_calories": { "name": "Last workout calories" },
+      "last_workout_steps": { "name": "Last workout steps" },
+      "last_workout_active_time": { "name": "Last workout active time" },
+      "last_workout_average_heart_rate": { "name": "Last workout average heart rate" },
+      "last_workout_peak_heart_rate": { "name": "Last workout peak heart rate" },
+      "next_class": { "name": "Next class" },
+      "classes_this_month": { "name": "Classes this month" },
+      "splat_points_this_month": { "name": "Splat points this month" },
+      "calories_this_month": { "name": "Calories this month" }
+    },
+    "calendar": {
+      "classes": { "name": "Classes" }
+    }
+  }
+}

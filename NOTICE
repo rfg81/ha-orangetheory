@@ -1,0 +1,10 @@
+Third-party software
+
+This repository bundles a modified copy of otf-api 0.22.0
+(https://github.com/NodeJSmith/otf-api), Copyright (c) 2024 Jessica Smith, licensed under the
+MIT License. The original license text is in custom_components/orangetheory/otf_api/LICENSE.
+
+Modifications: anonymize module and coloredlogs removed, imports made package-relative,
+token cache folder set through the OTF_API_CACHE_DIR environment variable.
+
+Not affiliated with Orangetheory Fitness, LLC. "Orangetheory" is a trademark of its respective owner.

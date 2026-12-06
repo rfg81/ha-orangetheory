@@ -1,0 +1,17 @@
+{
+  "domain": "orangetheory",
+  "name": "Orangetheory Fitness (unofficial)",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://github.com/NodeJSmith/otf-api",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "loggers": ["custom_components.orangetheory.otf_api", "pycognito", "botocore"],
+  "requirements": [
+    "pycognito>=2024.5.1",
+    "pendulum>=3.0.0",
+    "platformdirs>=4.3.6",
+    "tenacity>=9.0.0"
+  ],
+  "version": "0.1.0"
+}
