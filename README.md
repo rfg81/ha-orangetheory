@@ -1,8 +1,8 @@
 # Orangetheory Fitness (unofficial) for Home Assistant
 
-[![HACS Custom](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://hacs.xyz)
+[![Home Assistant Marketplace](https://img.shields.io/badge/Marketplace-custom%20repository-orange.svg)](https://contributors.home-assistant.io/marketplace/how-it-works/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Open your Home Assistant instance and open this repository inside HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=rfg81&repository=ha-orangetheory&category=integration)
+[![Open your Home Assistant instance and open this repository inside the Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=rfg81&repository=ha-orangetheory&category=integration)
 
 > **Disclaimer:** This project is **not affiliated with, endorsed by, sponsored by, or connected to
 > Orangetheory Fitness, LLC** or any of its studios in any way. "Orangetheory" and "Orangetheory Fitness"
@@ -28,24 +28,34 @@ unofficial [`otf-api`](https://github.com/NodeJSmith/otf-api) library, version 0
 
 ## Installation
 
-### Option 1: HACS (recommended)
+### Option 1: Marketplace (recommended)
 
-[HACS](https://hacs.xyz) must already be installed in your Home Assistant.
+Home Assistant 2026.11 and newer include the **Marketplace** (the former HACS) under
+**Settings > Marketplace**. Nothing to install first.
 
-1. Click the button below. It opens your Home Assistant and offers to add this repository to HACS.
+1. Click the button below. It opens your Home Assistant and shows this repository in the Marketplace.
 
-   [![Open your Home Assistant instance and open this repository inside HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=rfg81&repository=ha-orangetheory&category=integration)
+   [![Open your Home Assistant instance and open this repository inside the Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=rfg81&repository=ha-orangetheory&category=integration)
 
-2. Click **Download** and confirm.
+2. Accept the Marketplace warning if it's your first time (everything there comes from independent
+   developers and is not tested or supported by Home Assistant), then click **Download**.
 3. Restart Home Assistant.
 
 <details>
 <summary>The button doesn't work? Add the repository by hand</summary>
 
-1. In Home Assistant, open **HACS**.
-2. Open the three-dot menu (top right) and choose **Custom repositories**.
-3. Paste `https://github.com/rfg81/ha-orangetheory`, choose the category **Integration**, and click **Add**.
-4. Find **Orangetheory Fitness (unofficial)** in HACS, click **Download**, then restart Home Assistant.
+1. In Home Assistant, open **Settings > Marketplace**.
+2. Use the **Add from link** button and paste `https://github.com/rfg81/ha-orangetheory`.
+3. Find **Orangetheory Fitness (unofficial)**, click **Download**, then restart Home Assistant.
+
+</details>
+
+<details>
+<summary>Using an older Home Assistant (before 2026.11) with HACS?</summary>
+
+The same button works with [HACS](https://hacs.xyz). Or add the repository by hand: in HACS, open the
+three-dot menu, choose **Custom repositories**, paste `https://github.com/rfg81/ha-orangetheory`,
+pick the category **Integration**, click **Add**, then download it and restart Home Assistant.
 
 </details>
 
